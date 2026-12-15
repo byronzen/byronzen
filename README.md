@@ -1,6 +1,11 @@
+<p align="right">
+  🌐 <b>简体中文</b> ｜ <a href="https://github.com/byronzen/byronzen/blob/main/README.zh-HK.md">繁體中文（香港／澳門）</a> ｜ <a href="https://github.com/byronzen/byronzen/blob/main/README.en.md">English</a>
+</p>
+
 # Hi, I'm byronzen
 
-**AI 创新工程师（产品/策划）· AI 原生游戏产品经理 · Dev-Time + Runtime AI Builder**
+**AI 产品经理（游戏研发 Agent / AI 玩法策划）· 游戏 AI 策划 · Dev-Time + Runtime AI Builder**  
+<sub>大湾区常驻（广深港澳 1 小时高铁圈）｜ 粤语母语 / 普通话流利 / 英语读写 ｜ 15 年人类行为心理学 × 10 人团队交付</sub>
 
 专注于 **AI 原生游戏玩法与运行态 80/20 算力治理（轻量 RAG 记忆 / 幻觉护栏 / Token & IAA 单位经济）、多模态 AI 生产管线（2D / 3D / 骨骼 IK / 语音 / 配乐）工程化落地、可玩优先（Playable-First）极速 PoC 验真与量化质量门禁**。  
 本主页收录的 **4 款开源作品** 均提供 **HTTPS 免安装在线试玩链接 + 完整开源源码 + 全绿 CI/CD 质量门禁 + AI 游戏实战复盘**，完整打通 **「开发态多模态 3D/2.5D 产线（3 作）× 运行态 80/20 AI 原生交互与算力账本（1 作）」** 双闭环，欢迎直接点击体验。
