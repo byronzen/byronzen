@@ -11,9 +11,9 @@
 
 > 提示：当前在线试玩托管于 GitHub Pages（如国内网络加载偏慢可稍候刷新；国内直连镜像与 B 站实机视频同步整理中）。
 
-| #1 主打 · 3D 卡通海港搜打撤射击 | #2 运行态 AI 对话与成本治理原型 |
+| #1 主打 · 3D 卡通海港搜打撤射击（4.89 MB 秒开） | #2 运行态 AI 对话与成本治理原型 |
 | :---: | :---: |
-| [![金港柴兵实机画面](https://raw.githubusercontent.com/byronzen/paw-extract/main/docs/screenshots/01_title_dock.jpg)](https://byronzen.github.io/paw-extract/) | [![赤霄夜话沉浸首屏](https://raw.githubusercontent.com/byronzen/crimson-inn-ai/main/docs/screenshots/01_inn_stage.jpg)](https://byronzen.github.io/crimson-inn-ai/) |
+| [![金港柴兵8秒实机演示](https://raw.githubusercontent.com/byronzen/paw-extract/main/docs/screenshots/paw_extract_demo_8s.gif)](https://byronzen.github.io/paw-extract/) | [![赤霄夜话沉浸首屏](https://raw.githubusercontent.com/byronzen/crimson-inn-ai/main/docs/screenshots/01_inn_stage.jpg)](https://byronzen.github.io/crimson-inn-ai/) |
 | **《金港柴兵 / Paw Extract》** | **《赤霄夜话 / Crimson Inn AI》** |
 | 👉 **[在线试玩](https://byronzen.github.io/paw-extract/)** ｜ **[源码与复盘](https://github.com/byronzen/paw-extract)** | 👉 **[在线试玩](https://byronzen.github.io/crimson-inn-ai/)** ｜ **[源码与压测日志](https://github.com/byronzen/crimson-inn-ai)** |
 | **#3 3D 霓虹海岸街机竞速** | **#4 2.5D 横版水墨武侠动作** |
@@ -27,8 +27,7 @@
 
 ### 1. 《金港柴兵 / Paw Extract》— 3D 卡通阳光海港搜打撤（主打）
 - **核心玩法**：面向轻量 3 分钟单局节奏的「搜 · 打 · 撤 · 建」闭环（外围补给 → 中央金库 → 机械巨蟹 Boss → 8 秒撤离信号塔），支持 `V` 键俯视/越肩双 360° 视角、4 把金箱随机爆枪、1 格防挫败钛金安全箱与 3D 码头工坊。
-- **关键改刀与账本**：先以灰盒验通手感，首版 56 分钟跑通（外部生成成本约 `$4.08`），随后根据亲自试玩做了 3 轮改刀（修高刷移动残影、用 Blender 9 骨绑定 + Three.js 实时双骨 IK 解决持枪穿帮、加 10% 残血防秒杀保底，累计外部成本约 `$10.66`）；配套 114 项 60 Hz 仿真单测与 23 条音频解码校验。
-- **当前下一步**：正在针对制作人视觉反馈做 UI 去糙（重做血条/光效/HUD）与 GLB 压缩瘦身，准备上架公网平台收集第一批真实陌生玩家留存与吐槽数据。
+- **关键改刀与账本**：先以灰盒验通手感，首版 56 分钟跑通（外部生成成本约 `$4.08`），随后根据亲自试玩与视觉反馈完成多轮改刀（修 144Hz 移动残影、Blender 9 骨绑定 + Three.js 实时双骨 IK 解决持枪穿帮、10% 残血防秒杀保底、圆角胶囊血甲条与立体能量弹道、HUD 降噪、Meshopt + WebP 将 12 个模型由 `12.50 MB` 压至 `2.91 MB`、整包仅 **`4.89 MB`**，累计外部成本约 `$10.66`）；配套 122 项自动化单测、23 条音频真解码与零隐私匿名反馈战报功能，现已打包发布公网平台收集陌生玩家真实留存与吐槽数据。
 
 ### 2. 《赤霄夜话 / Crimson Inn AI》— 运行态 AI 角色对话原型
 - **核心验证**：承接《赤霄绘卷》战后长草期场景，探索 5 轮情绪破冰对话中「80% 本地确定性状态机 + 20% 轻量结构化 LLM」的控本架构；点击右上角「运行态面板」可查看路由、基于中文双字切分的本地轻量记忆检索，以及输入正则预过滤 + 输出 5 字段 JSON Schema 校验兜底。
